@@ -1,0 +1,18 @@
+n=4 iter=0 cons=3 status=0 obj=4.0 t=0.0
+  edges=4 bad_cycles=0
+EXACT n=4 ex=4
+n=5 iter=0 cons=15 status=0 obj=6.0 t=0.0
+  edges=6 bad_cycles=0
+EXACT n=5 ex=6
+n=6 iter=0 cons=45 status=0 obj=7.0 t=0.1
+  edges=7 bad_cycles=0
+EXACT n=6 ex=7
+n=7 iter=0 cons=105 status=0 obj=9.0 t=0.3
+  edges=9 bad_cycles=0
+EXACT n=7 ex=9
+n=8 iter=0 cons=210 status=0 obj=11.0 t=2.4
+  edges=11 bad_cycles=0
+EXACT n=8 ex=11
+n=9 iter=0 cons=378 status=0 obj=13.0 t=56.2
+  edges=13 bad_cycles=0
+EXACT n=9 ex=13

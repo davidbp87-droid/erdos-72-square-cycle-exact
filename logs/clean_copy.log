@@ -1,0 +1,31 @@
+n=4 iter=0 cons=3 status=0 obj=4.0 t=0.0
+  edges=4 bad_cycles=0
+EXACT n=4 ex=4
+n=5 iter=0 cons=15 status=0 obj=6.0 t=0.0
+  edges=6 bad_cycles=0
+EXACT n=5 ex=6
+n=6 iter=0 cons=45 status=0 obj=7.0 t=0.1
+  edges=7 bad_cycles=0
+EXACT n=6 ex=7
+n=7 iter=0 cons=105 status=0 obj=9.0 t=0.2
+  edges=9 bad_cycles=0
+EXACT n=7 ex=9
+n=8 iter=0 cons=210 status=0 obj=11.0 t=2.3
+  edges=11 bad_cycles=0
+EXACT n=8 ex=11
+n=9 iter=0 cons=378 status=0 obj=13.0 t=43.2
+  edges=13 bad_cycles=0
+EXACT n=9 ex=13
+n=10 lower_bound=15
+n=11 lower_bound=16
+n=12 lower_bound=18
+n=13 lower_bound=19
+n=14 lower_bound=21
+brute n=4: ex=4 match=True
+brute n=5: ex=6 match=True
+brute n=6: ex=7 match=True
+brute n=7: ex=9 match=True
+witnesses: 6 rows OK
+lower-bound witnesses: 5 rows OK
+negative control detected: True
+PASS

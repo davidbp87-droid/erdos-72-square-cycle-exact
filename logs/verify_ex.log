@@ -1,0 +1,8 @@
+brute n=4: ex=4 match=True
+brute n=5: ex=6 match=True
+brute n=6: ex=7 match=True
+brute n=7: ex=9 match=True
+witnesses: 6 rows OK
+lower-bound witnesses: 5 rows OK
+negative control detected: True
+PASS
