@@ -57,3 +57,14 @@ deterministic randomised greedy + local improvement
 
 Requires python3 with scipy/numpy. Recomputes exact table, lower
 bounds, and verifies.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submission h121kx: VERIFIED)
+
+The reviewer reports that exhaustive enumeration settles the entries
+left open above: ex(n,{C4,C9}) = 15, 16, 18, 20, 21, 23 for
+n = 10..15 (in particular raising our n = 13 lower bound from 19 to
+20), and that for n ≤ 9 the numbers coincide with the classical
+C4-free values, OEIS A006855. Those n ≥ 10 exact values are the
+reviewer's (2026-12-27), cited here and not claimed as computed in
+this package, whose own exact claim remains n ≤ 9 with the lower
+bounds tabulated above. Still finite/partial, no prize.
